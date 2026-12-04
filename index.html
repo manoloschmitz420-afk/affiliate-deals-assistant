@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An affiliate promotion assistant that helps resellers discover and share Mercado Livre deals through WhatsApp.">
+  <title>Affiliate Deals Assistant | Application Overview</title>
+  <style>
+    :root {
+      --ink: #172033; --muted: #647087; --blue: #2457d6;
+      --blue-dark: #183fa7; --pale: #eef3ff; --line: #e5eaf2;
+      --white: #fff; --green: #16845b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--ink); background: #f7f9fc; line-height: 1.6;
+    }
+    .topbar { padding: 18px 24px; background: var(--white); border-bottom: 1px solid var(--line); }
+    .topbar-inner { max-width: 1080px; margin: auto; display: flex; align-items: center; gap: 12px; font-weight: 750; }
+    .mark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 11px; color: white; background: var(--blue); font-size: 18px; }
+    main { max-width: 1080px; margin: auto; padding: 64px 24px 72px; }
+    .hero { padding: 52px; border-radius: 26px; color: white; background: linear-gradient(125deg, #183fa7, #3475ed); box-shadow: 0 18px 50px rgba(36,87,214,.18); }
+    .eyebrow { text-transform: uppercase; letter-spacing: .13em; font-size: 12px; font-weight: 800; opacity: .82; }
+    h1 { max-width: 720px; margin: 14px 0 18px; font-size: clamp(34px, 5vw, 54px); line-height: 1.08; letter-spacing: -.035em; }
+    .hero p { max-width: 720px; margin: 0; font-size: 18px; color: #e9efff; }
+    .tag { display: inline-block; margin-top: 28px; padding: 7px 12px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; font-size: 13px; color: #f4f7ff; }
+    section { margin-top: 54px; }
+    h2 { margin: 0 0 12px; font-size: 27px; letter-spacing: -.02em; }
+    .intro { max-width: 760px; margin: 0; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+    .card { padding: 24px; border: 1px solid var(--line); border-radius: 18px; background: white; }
+    .num { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--pale); color: var(--blue); font-weight: 800; }
+    .card h3 { margin: 16px 0 7px; font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .audience { display: grid; grid-template-columns: 1.2fr .8fr; gap: 24px; align-items: stretch; }
+    .audience-copy, .note { padding: 28px; border-radius: 18px; background: white; border: 1px solid var(--line); }
+    .note { background: var(--pale); border-color: #dce6ff; }
+    .note strong { color: var(--blue-dark); }
+    ul { padding-left: 20px; margin: 14px 0 0; color: var(--muted); }
+    li { margin: 7px 0; }
+    .footer { margin-top: 60px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    @media (max-width: 760px) {
+      main { padding: 32px 16px 48px; }
+      .hero { padding: 32px 24px; }
+      .cards, .audience { grid-template-columns: 1fr; }
+      section { margin-top: 40px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="mark">↗</div>
+      <span>Affiliate Deals Assistant</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="eyebrow">Application overview</div>
+      <h1>Discover deals. Share opportunities. Support resellers.</h1>
+      <p>
+        Affiliate Deals Assistant is designed to collect and organize product links
+        and promotional offers from Mercado Livre, then make them easier to share
+        with members of a WhatsApp group focused on resellers.
+      </p>
+      <span class="tag">Project presentation · English</span>
+    </div>
+
+    <section>
+      <h2>What the application is for</h2>
+      <p class="intro">
+        The application aims to help resellers find relevant products and attractive
+        promotions in one organized workflow, so they can review offers and access
+        affiliate links shared with their community.
+      </p>
+    </section>
+
+    <section>
+      <h2>How the workflow is intended to work</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Collect offers</h3>
+          <p>Gather product links and promotional opportunities from Mercado Livre.</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Organize information</h3>
+          <p>Arrange offers so they can be reviewed and shared with the intended audience.</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Share with resellers</h3>
+          <p>Distribute affiliate links and deal information in a WhatsApp group for resellers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="audience">
+      <div class="audience-copy">
+        <h2>Who it serves</h2>
+        <p class="intro">
+          The intended audience is a community of resellers who want to discover
+          products, follow promotional opportunities, and access affiliate links
+          that may help them generate sales.
+        </p>
+        <ul>
+          <li>Resellers looking for product opportunities</li>
+          <li>Members of a WhatsApp deals community</li>
+          <li>People interested in affiliate product promotions</li>
+        </ul>
+      </div>
+      <aside class="note">
+        <h2>Purpose of this page</h2>
+        <p>
+          This page provides an overview of the application's purpose and intended
+          workflow for review purposes. It is a project presentation, not a claim
+          that every feature or integration is already operational.
+        </p>
+        <p><strong>Platform focus:</strong> Mercado Livre affiliate links and WhatsApp sharing.</p>
+      </aside>
+    </section>
+
+    <div class="footer">
+      Affiliate Deals Assistant · Application overview
+    </div>
+  </main>
+</body>
+</html>
